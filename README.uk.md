@@ -1,4 +1,4 @@
-[English](README.md) | **Українська**
+[English](README.md) | **Українська** | [Русский](README.ru.md)
 
 # SupervisingSecretBot
 
@@ -38,3 +38,7 @@ npm run build   # компіляція у dist/
 npm start       # запуск dist/main.js
 npm run lint    # перевірка ESLint
 ```
+
+## Ліцензія
+
+[MIT](LICENSE)
